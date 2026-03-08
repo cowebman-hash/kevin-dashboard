@@ -1,0 +1,18 @@
+[
+  {
+    "id": "proj_1",
+    "name": "Terry's Equipment GEO",
+    "description": "AI-optimized content for Shopify site",
+    "status": "active",
+    "createdAt": "2026-03-07T06:00:00.000Z",
+    "updatedAt": "2026-03-07T21:30:00.000Z"
+  },
+  {
+    "id": "proj_2",
+    "name": "Kevin Dashboard",
+    "description": "Personal dashboard - emails, todos, projects",
+    "status": "active",
+    "createdAt": "2026-03-08T05:53:00.000Z",
+    "updatedAt": "2026-03-08T05:53:00.000Z"
+  }
+]

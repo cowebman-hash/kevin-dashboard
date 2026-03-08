@@ -1,0 +1,19 @@
+{
+  "active": [
+    {
+      "id": "todo_1",
+      "text": "Implement Terry's Equipment Shopify GEO changes",
+      "source": "telegram",
+      "completed": false,
+      "createdAt": "2026-03-07T21:30:00.000Z"
+    },
+    {
+      "id": "todo_2", 
+      "text": "Review the new dashboard app",
+      "source": "manual",
+      "completed": false,
+      "createdAt": "2026-03-08T05:53:00.000Z"
+    }
+  ],
+  "archived": []
+}
